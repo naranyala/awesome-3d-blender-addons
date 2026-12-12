@@ -350,6 +350,7 @@ Short version: the upside is speed, consistency, and domain coverage. The cost i
 - [Apply Modifiers with Shape Keys](https://extensions.blender.org/add-ons/apply-modifiers-with-shape-keys/) 🔓 — Fix "modifier cannot be applied" error.
 - [3D Print Toolbox](https://extensions.blender.org/add-ons/3d-print-toolbox/) 🔓 — Utilities for 3D printing (overlap, thickness checks).
 - [MeasureIt](https://extensions.blender.org/add-ons/measureit/) 🔓 — Measurements and annotations.
+- [Blender Instance Budget](https://github.com/moisesaguiarjunior/blender-instance-budget) 🧩🔓 — Background script that ranks evaluated meshes by triangle count across instances (MIT, tested on Blender 5.3.0, no external packages).
 - [Texel Density Checker](https://extensions.blender.org/add-ons/texel-density-checker/) 🔓 — UV texel density toolset.
 - [Mio3 UV](https://extensions.blender.org/add-ons/mio3-uv/) 🔓 — UV editing assistant.
 - [Flat UV Mapper](https://extensions.blender.org/add-ons/flat-uv-mapper/) 🔓 — CSG-style planar face UV mapping (tile/offset/rotate).
