@@ -269,6 +269,7 @@ Short version: the upside is speed, consistency, and domain coverage. The cost i
 ### Import / Export & Interop
 
 - [glTF 2.0 I/O](https://github.com/KhronosGroup/glTF-Blender-IO) 🧱🔓 — Built-in Khronos glTF importer/exporter.
+- [Rhino to Blender Sync](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-Blender-Sync) 🔌🔓 — MIT add-on for one-way 3DM updates that preserve Blender materials. Requires Rhino 8/9 on Windows and targets Blender 5.2.1. [Installation](https://github.com/ChihyuTsai-Oli/LoopFlow_Rhino-to-Blender-Sync#quick-start).
 - [Better Collada](https://github.com/godotengine/collada-exporter) 🔓 — Improved Collada export.
 - [Blender Source Tools](https://github.com/ValveSoftware/blender_source_tools) 🔓 — Valve Source engine export.
 - [Niftools](https://github.com/niftools/blender_niftools) 🔓 — Bethesda/Gamebryo .nif import/export.
